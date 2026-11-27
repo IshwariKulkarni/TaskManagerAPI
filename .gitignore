@@ -1,0 +1,28 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Environment variables & secrets
+.env
+.env.*
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Django local files & logs
+*.log
+local_settings.py
+db.sqlite3
+/media
+/staticfiles
+
+# IDEs & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
